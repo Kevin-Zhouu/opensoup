@@ -1,0 +1,16 @@
+{
+  "name": "opensoup",
+  "metadata": {
+    "description": "Compile real computational, float64-executed interactive HTML notebooks with live sliders, counterfactual failure scenarios, pan-and-zoom animated canvases, and linked KaTeX Markdown study notes in one shot with zero API keys."
+  },
+  "owner": {
+    "name": "OpenSoup Contributors",
+    "url": "https://github.com/Kevin-Zhouu/opensoup"
+  },
+  "plugins": [
+    {
+      "name": "opensoup",
+      "source": "./"
+    }
+  ]
+}

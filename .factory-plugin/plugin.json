@@ -1,0 +1,24 @@
+{
+  "name": "opensoup",
+  "description": "Compile real computational, float64-executed interactive HTML notebooks (animated math plots, attention/tensor computation, distributed systems replays, algorithms, 60fps TensorGraph labs, and linked KaTeX Markdown notes) in one shot with zero npm install and zero API keys.",
+  "version": "0.4.0",
+  "author": {
+    "name": "OpenSoup Contributors",
+    "url": "https://github.com/Kevin-Zhouu/opensoup"
+  },
+  "homepage": "https://opensoup.app",
+  "repository": "https://github.com/Kevin-Zhouu/opensoup",
+  "license": "MIT",
+  "keywords": [
+    "explorable-explanations",
+    "interactive-notebooks",
+    "computational-visualization",
+    "math",
+    "machine-learning",
+    "distributed-systems",
+    "algorithms",
+    "mermaid-upgrade",
+    "html-export",
+    "opensoup"
+  ]
+}

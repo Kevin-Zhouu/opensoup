@@ -1,0 +1,23 @@
+name: opensoup
+display_name: OpenSoup
+version: "0.4.0"
+description: Compile real computational, float64-executed interactive HTML notebooks with live sliders, counterfactual failure scenarios, and linked KaTeX study notes using the bundled zero-dependency opensoup CLI.
+invocation:
+  skill_file: SKILL.md
+  runtime: node
+  min_node_version: "20"
+  entrypoint: bin/opensoup.mjs
+  requires_network: false
+  requires_api_keys: false
+capabilities:
+  - interactive-html-notebooks
+  - float64-math-plots
+  - linear-algebra-tensors
+  - distributed-systems-replay
+  - algorithm-step-traces
+  - realtime-tensorgraph-labs
+  - mermaid-and-codebase-upgrade
+default_prompts:
+  - Build an interactive OpenSoup HTML notebook explaining scaled dot-product attention with a live temperature slider and sharp vs flat scenarios.
+  - Turn this codebase's request architecture into an interactive OpenSoup HTML walkthrough with happy-path and failure-mode scenarios.
+  - Upgrade this static Mermaid diagram into an interactive OpenSoup HTML notebook I can scrub step by step.

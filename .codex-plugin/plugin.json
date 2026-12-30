@@ -1,0 +1,46 @@
+{
+  "name": "opensoup",
+  "description": "Compile real computational, float64-executed interactive HTML notebooks (animated math plots, attention/tensor computation, distributed systems replays, algorithms, 60fps TensorGraph labs, and linked KaTeX Markdown notes) in one shot with zero npm install and zero API keys.",
+  "version": "0.4.0",
+  "author": {
+    "name": "OpenSoup Contributors",
+    "url": "https://github.com/Kevin-Zhouu/opensoup"
+  },
+  "homepage": "https://opensoup.app",
+  "repository": "https://github.com/Kevin-Zhouu/opensoup",
+  "license": "MIT",
+  "keywords": [
+    "explorable-explanations",
+    "interactive-notebooks",
+    "computational-visualization",
+    "math",
+    "machine-learning",
+    "distributed-systems",
+    "algorithms",
+    "mermaid-upgrade",
+    "html-export",
+    "opensoup"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenSoup",
+    "shortDescription": "Interactive HTML notebooks",
+    "longDescription": "OpenSoup turns any technical topic, codebase, paper, or static Mermaid diagram into a Bret Victor and 3Blue1Brown-grade interactive HTML notebook in one shot.\n\nInstead of generating static boxes or hallucinating hand-typed numbers, your agent writes a compact declarative JSON spec while OpenSoup's bundled deterministic compiler executes float64 math, verifies invariants across every scenario, rejects dead sliders and overlapping labels, computes ELK and atomic layouts, and exports one zero-dependency offline .html file.\n\nEvery exported notebook opens offline in any browser with smooth pure-f(t) timeline scrubbing, live parameter sliders, counterfactual failure scenarios, hover provenance, warm alabaster and obsidian themes, and linked KaTeX Markdown study notes.\n\nSupported computational domains: calculus and signal plots, 2D vectors and linear transforms, matrix and self-attention tensor computation, distributed systems and protocol replays, 1D pointer algorithms and 2D DP tables, live 60fps 2D PDE and autograd TensorGraph labs, codebase architecture walkthroughs, and static Mermaid/draw.io upgrades.",
+    "developerName": "OpenSoup Contributors",
+    "category": "Education",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://opensoup.app",
+    "supportURL": "https://github.com/Kevin-Zhouu/opensoup/issues",
+    "privacyPolicyURL": "https://github.com/Kevin-Zhouu/opensoup/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/Kevin-Zhouu/opensoup/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Build an interactive OpenSoup HTML notebook explaining scaled dot-product attention with a live temperature slider.",
+      "Turn this codebase architecture into a scrubbable OpenSoup HTML walkthrough with failure scenarios.",
+      "Upgrade this static Mermaid diagram into an interactive OpenSoup HTML explainer."
+    ],
+    "brandColor": "#2f6848"
+  }
+}
