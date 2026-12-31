@@ -89,8 +89,8 @@ If you only need a quick 3-box static flowchart embedded directly inside a GitHu
 - **Matrix & Tensor Computation (`--kind matrix`):** Live float64 `matmul`, `transpose`, `scale`, `softmax`, `mask`, and attention weight matrices with cell-level hover provenance.
 - **Distributed Systems & Protocols (`--kind flow`):** Zone-column ELK layouts, typed data/control planes, animated packets (`call`), midpoint shields (`block`), persistent badges, and branching failure `scenarios`.
 - **Algorithms & Dynamic Programming (`--kind math`):** 1D array pointers (`L`, `mid`, `R`), sliding windows, 2D DP tables with dependency arcs, and verified loop invariants.
-- **Live 60fps Compute & Autograd Labs (`--kind compute`):** Declarative `tensorGraph` 2D PDE diffusion/wave fields, analytical autograd MLP training, and causal sequence/LLM forward passes.
-- **Codebase Walkthroughs & Mermaid Upgrades:** Grounded 1-to-2-frame repository explanations and interactive upgrades of static Mermaid, draw.io, or PlantUML diagrams.
+- **Neural Networks & Live 60fps Compute Labs (`--kind compute`):** Declarative `tensorGraph` CNNs, MLPs, analytical autograd trainers with live 3D loss landscapes and filter ablation surgery (see the bundled offline benchmark [skills/opensoup/examples/live-cnn-vision.json](skills/opensoup/examples/live-cnn-vision.json) + [skills/opensoup/references/type-neural-networks.md](skills/opensoup/references/type-neural-networks.md)), 2D PDE diffusion/wave fields, and causal sequence/LLM forward passes.
+- **Codebase Walkthroughs, Jupyter `.ipynb` Conversion & Mermaid Upgrades:** Grounded 1-to-2-frame repository explanations, deterministic `.ipynb` distillation (`start --from <notebook.ipynb>`), and interactive upgrades of static Mermaid, draw.io, or PlantUML diagrams.
 
 ---
 
@@ -99,6 +99,9 @@ If you only need a quick 3-box static flowchart embedded directly inside a GitHu
 Your coding agent invokes the bundled binary automatically via `node "<skill-dir>/bin/opensoup.mjs"`:
 
 ```bash
+# Compile the bundled offline 2-frame Live CNN neural-network benchmark directly
+node skills/opensoup/bin/opensoup.mjs build skills/opensoup/examples/live-cnn-vision.json --note skills/opensoup/examples/live-cnn-vision.md -o live-cnn.html --open
+
 # One-shot strict compile + verify + offline interactive HTML build (strict ON by default)
 node skills/opensoup/bin/opensoup.mjs build .opensoup/attention.json --note .opensoup/attention.md -o attention.html --open
 

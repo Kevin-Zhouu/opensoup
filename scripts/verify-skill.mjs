@@ -214,6 +214,27 @@ function checkIsolatedRuntime(expectedVersion) {
       }
     }
     console.log(`[ok] Isolated zero-node_modules CLI built & strictly verified ${builtHtmlCount}/${exemplarCount} standalone HTML notebooks`);
+
+    const examplesDir = join(isoSkill, 'examples');
+    if (existsSync(examplesDir)) {
+      const exampleFiles = readdirSync(examplesDir).filter((f) => f.endsWith('.json')).sort();
+      let builtExamples = 0;
+      for (const ef of exampleFiles) {
+        const exJson = join(examplesDir, ef);
+        const exMd = exJson.replace(/\.json$/, '.md');
+        const exHtml = join(workDir, ef.replace(/\.json$/, '.html'));
+        const res = run(['build', exJson, ...(existsSync(exMd) ? ['--note', exMd] : []), '-o', exHtml]);
+        assert(res.status === 0, 'examples', `${ef} failed strict build:\n${res.stderr}\n${res.stdout}`);
+        if (existsSync(exHtml)) {
+          const rawSpec = readFileSync(exJson, 'utf8');
+          const html = readFileSync(exHtml, 'utf8');
+          assert(!rawSpec.includes('/models/'), 'examples', `${ef} must not reference non-offline /models/ URLs`);
+          assert(html.includes('window.__OPENSOUP_INLINE__=') && !html.includes('/*__OPENSOUP_INLINE_PAYLOAD__*/null'), 'examples', `${ef} produced malformed HTML`);
+          builtExamples++;
+        }
+      }
+      console.log(`[ok] Isolated zero-node_modules CLI built & strictly verified ${builtExamples}/${exampleFiles.length} flagship example(s) in examples/`);
+    }
   } finally {
     rmSync(sandbox, { recursive: true, force: true });
   }
