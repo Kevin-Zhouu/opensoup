@@ -4,7 +4,7 @@ Use `tensorGraph` for live 60fps 2D PDE/physics fields, analytical autograd neur
 
 ## Three Core Compute Modes
 1. **Live 2D Feedback Fields (PDEs, diffusion, waves, automata):** Declare 2D/3D tensors (`[1, H, W]`), `conv2d` stencils, `binary`/`unary` updates, `packRgb`, and `feedback: [{ from, to }]`. Advance via `{"tgTick": 1}`.
-2. **Live Analytical Autograd Training (MLP/XOR/classifiers):** Declare `xavier`/`zeros` weights, `linear` + `act` ops, and `train: { params, input, target, output, loss, optimizer, lr }`. Advance via `{"tgTrain": 1}`.
+2. **Neural Networks & Analytical Autograd Training (CNNs, MLPs, 3D Loss Landscapes, Ablation):** See the dedicated benchmark guide [type-neural-networks.md](type-neural-networks.md) and the full flagship 2-frame CNN example [../examples/live-cnn-vision.json](../examples/live-cnn-vision.json) + [../examples/live-cnn-vision.md](../examples/live-cnn-vision.md).
 3. **Causal Sequence / Transformer Labs:** Declare `tokenizer`, `embed`, `norm`, `linear`, `attention` (`causal: "param:..."`), `softmax`, `topk`, and optional SHA-256 verified DataPacks created with `opensoup pack`.
 
 Run `node "<skill-dir>/bin/opensoup.mjs" guide --ext tensorgraph` or `--ext lab` for the complete op and widget catalog.
